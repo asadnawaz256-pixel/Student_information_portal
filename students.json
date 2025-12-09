@@ -1,0 +1,26 @@
+[
+    {
+        "name": "Muhammad Asad Nawaz",
+        "roll_no": "B23S0243CS010",
+        "department": "Computer Science",
+        "email": "hajjs@ahtistore.online"
+    },
+    {
+        "name": "Usman Munir",
+        "roll_no": "FA22-BCS-004",
+        "department": "Computer Science",
+        "email": "usmanmuinir.098@gmail.com"
+    },
+    {
+        "name": "Talha Gulsher",
+        "roll_no": "FA22-BCS-009",
+        "department": "Artificial Intelligence",
+        "email": "talhagulsher9989@gmail.com"
+    },
+    {
+        "name": "Salman Ahmed",
+        "roll_no": "B23S0243DS98",
+        "department": "Data Science",
+        "email": "salman.ahmed767@gmail.com"
+    }
+]

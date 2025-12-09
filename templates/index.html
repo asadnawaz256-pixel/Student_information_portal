@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Information Portal - Home</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎓 Student Information Portal</h1>
+            <p class="subtitle">Manage and view student information efficiently</p>
+        </header>
+
+        <main>
+            <div class="welcome-section">
+                <h2>Welcome!</h2>
+                <p>This portal allows you to manage student information. You can add new students, view all students, and search for specific students by their roll number.</p>
+            </div>
+
+            <div class="navigation-cards">
+                <div class="card">
+                    <div class="card-icon">➕</div>
+                    <h3>Add Student</h3>
+                    <p>Register a new student in the system</p>
+                    <a href="{{ url_for('add') }}" class="btn btn-primary">Add Student</a>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon">👥</div>
+                    <h3>View Students</h3>
+                    <p>See all registered students</p>
+                    <a href="{{ url_for('students') }}" class="btn btn-primary">View All Students</a>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon">🔍</div>
+                    <h3>Search Student</h3>
+                    <p>Find a student by roll number</p>
+                    <a href="{{ url_for('search') }}" class="btn btn-primary">Search</a>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2025 Student Information Portal</p>
+        </footer>
+    </div>
+</body>
+</html>
+
